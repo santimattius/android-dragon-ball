@@ -19,7 +19,7 @@ gson = "2.15.0"
 coil = "3.6.3"
 
 koinBom = "4.2.2"
-koinCompilerPlugin = "1.2.1"
+koinCompilerPlugin = "1.2.3"
 
 nav3Core = "1.2.0"
 lifecycleViewmodelNav3 = "2.11.0"
