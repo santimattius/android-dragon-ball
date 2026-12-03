@@ -1,6 +1,7 @@
 package com.santimattius.basic.skeleton.mockwebserver
 
-import com.google.gson.annotations.SerializedName
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
 import retrofit2.http.GET
 
 interface ExampleService {
@@ -9,6 +10,7 @@ interface ExampleService {
     suspend fun platform(): Platform
 }
 
+@Serializable
 data class Platform(
-    @SerializedName("platform") val platform: String
+    @SerialName("platform") val platform: String
 )
