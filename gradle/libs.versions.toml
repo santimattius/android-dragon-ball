@@ -24,6 +24,7 @@ nav3Core = "1.2.2"
 lifecycleViewmodelNav3 = "2.11.1"
 kotlinxSerializationCore = "1.13.0"
 material3AdaptiveNav3 = "1.3.0"
+androidxWeb = "1.0.0-alpha02"
 
 # Testing
 junit = "4.13.2"
@@ -86,6 +87,10 @@ kotlinx-serialization-core = { module = "org.jetbrains.kotlinx:kotlinx-serializa
 # Optional Material3 adaptive layouts integration for Navigation 3.
 androidx-material3-adaptive-navigation3 = { group = "androidx.compose.material3.adaptive", name = "adaptive-navigation3", version.ref = "material3AdaptiveNav3" }
 
+
+# Web
+androidx-web = { module = "androidx.web:web", version.ref = "androidxWeb" }
+androidx-web-compose = { module = "androidx.web:web-compose", version.ref = "androidxWeb" }
 
 # Android core
 core_ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }

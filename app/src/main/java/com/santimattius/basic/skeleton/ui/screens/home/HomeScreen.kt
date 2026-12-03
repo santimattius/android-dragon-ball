@@ -11,9 +11,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Code
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -46,11 +50,13 @@ import org.koin.compose.viewmodel.koinViewModel
 fun HomeScreenRoute(
     viewModel: HomeViewModel = koinViewModel<HomeViewModel>(),
     onClick: (Character) -> Unit = {},
+    onOpenRepository: () -> Unit = {},
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     HomeScreen(
         state = state,
-        onClick = onClick
+        onClick = onClick,
+        onOpenRepository = onOpenRepository,
     )
 }
 
@@ -58,11 +64,20 @@ fun HomeScreenRoute(
 fun HomeScreen(
     state: HomeUiState,
     onClick: (Character) -> Unit = {},
+    onOpenRepository: () -> Unit = {},
 ) {
     Scaffold(
         topBar = {
             AppBar(
                 title = stringResource(id = R.string.app_name),
+                actions = {
+                    IconButton(onClick = onOpenRepository) {
+                        Icon(
+                            imageVector = Icons.Filled.Code,
+                            contentDescription = stringResource(R.string.open_repository),
+                        )
+                    }
+                },
             )
         },
     ) {
