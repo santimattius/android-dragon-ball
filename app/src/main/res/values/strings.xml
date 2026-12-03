@@ -2,4 +2,7 @@
     <string name="app_name">Dragon Ball</string>
     <string name="select_character">Select a character</string>
     <string name="text_desc_main_action">Say Hello Android</string>
+    <string name="back">Back</string>
+    <string name="open_repository">Open GitHub repository</string>
+    <string name="repository_title">GitHub repository</string>
 </resources>

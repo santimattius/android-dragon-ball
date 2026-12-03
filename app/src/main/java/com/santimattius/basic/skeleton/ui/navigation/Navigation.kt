@@ -27,12 +27,16 @@ import androidx.navigation3.ui.NavDisplay
 import com.santimattius.basic.skeleton.ui.screens.detail.DetailScreenRoute
 import com.santimattius.basic.skeleton.ui.screens.detail.DetailViewModel
 import com.santimattius.basic.skeleton.ui.screens.home.HomeScreenRoute
+import com.santimattius.basic.skeleton.ui.screens.web.WebScreen
 import kotlinx.serialization.Serializable
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf
 
 @Serializable
 data object Home : NavKey
+
+@Serializable
+data object Web : NavKey
 
 @Serializable
 data class Detail(val id: String) : NavKey
@@ -73,15 +77,18 @@ fun AppNavGraph(deepLinkIntent: Intent? = null) {
                     detailPlaceholder = { DetailPlaceholder() }
                 )
             ) {
-                HomeScreenRoute {
-                    val detail = Detail(it.id.toString())
-                    // Replace the visible detail instead of stacking one per tap.
-                    if (backStack.lastOrNull() is Detail) {
-                        backStack[backStack.lastIndex] = detail
-                    } else {
-                        backStack.add(detail)
-                    }
-                }
+                HomeScreenRoute(
+                    onClick = {
+                        val detail = Detail(it.id.toString())
+                        // Replace the visible detail instead of stacking one per tap.
+                        if (backStack.lastOrNull() is Detail) {
+                            backStack[backStack.lastIndex] = detail
+                        } else {
+                            backStack.add(detail)
+                        }
+                    },
+                    onOpenRepository = { backStack.add(Web) },
+                )
             }
             entry<Detail>(
                 metadata = ListDetailSceneStrategy.detailPane()
@@ -91,6 +98,9 @@ fun AppNavGraph(deepLinkIntent: Intent? = null) {
                     showBackButton = !isTwoPane,
                     onBack = { backStack.removeLastOrNull() }
                 )
+            }
+            entry<Web> {
+                WebScreen(onBack = { backStack.removeLastOrNull() })
             }
         }
     )
