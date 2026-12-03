@@ -108,11 +108,11 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.navigation3)
     implementation(libs.androidx.material3.adaptive.navigation3)
     implementation(libs.kotlinx.serialization.core)
+    implementation(libs.kotlinx.serialization.json)
 
     implementation(libs.bundles.coroutine)
     implementation(libs.bundles.retrofit)
     testImplementation(libs.coroutine.test)
-    implementation(libs.gson.core)
     testImplementation(libs.mockwebserver)
 
     implementation(platform(libs.koin.bom))

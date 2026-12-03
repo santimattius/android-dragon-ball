@@ -1,14 +1,17 @@
 package com.santimattius.basic.skeleton.core.data
 
-import com.google.gson.annotations.SerializedName
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
 
+@Serializable
 data class DragonBallCharacter(
-    @SerializedName("id") override val id: Long,
-    @SerializedName("name") override val name: String,
-    @SerializedName("description") override val description: String,
-    @SerializedName("image") override val imageUrl: String,
+    @SerialName("id") override val id: Long,
+    @SerialName("name") override val name: String,
+    @SerialName("description") override val description: String,
+    @SerialName("image") override val imageUrl: String,
 ) : Character
 
+@Serializable
 data class DragonBallCharacterResponse(
-    @SerializedName("items") val items: List<DragonBallCharacter>
+    @SerialName("items") val items: List<DragonBallCharacter>
 )

@@ -1,22 +1,18 @@
 package com.santimattius.basic.skeleton
 
-import com.google.gson.Gson
-import com.google.gson.GsonBuilder
 import com.santimattius.basic.skeleton.core.data.DragonBallCharacter
 import com.santimattius.basic.skeleton.core.data.DragonBallCharacterResponse
 import com.santimattius.basic.skeleton.core.data.DragonBallCharacterService
 import com.santimattius.basic.skeleton.tools.helpers.JsonLoader
+import kotlinx.serialization.json.Json
 
 class MockDragonBallCharacterService : DragonBallCharacterService {
     private val jsonLoader = JsonLoader()
-    private val gson: Gson = GsonBuilder().create()
+    private val json = Json { ignoreUnknownKeys = true }
 
     override suspend fun getCharacters(): DragonBallCharacterResponse {
-        val json = jsonLoader.load("dragon-ball-response.json")
-        return gson.fromJson(
-            json,
-            DragonBallCharacterResponse::class.java
-        )
+        val text = jsonLoader.load("dragon-ball-response.json")
+        return json.decodeFromString<DragonBallCharacterResponse>(text)
     }
 
     override suspend fun findCharacterById(id: Long): DragonBallCharacter {
