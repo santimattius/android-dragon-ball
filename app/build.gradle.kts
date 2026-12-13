@@ -46,6 +46,13 @@ android {
                 "proguard-rules.pro"
             )
         }
+        // Release-like variant for Macrobenchmark: minified, non-debuggable,
+        // signed with the debug key, and backed by a local data set (src/benchmark).
+        create("benchmark") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += listOf("release")
+        }
     }
     testOptions {
         unitTests {
@@ -98,6 +105,7 @@ dependencies {
     implementation(libs.lifecycle.runtime.compose)
     testImplementation(libs.lifecycle.viewmodel.testing)
     implementation(libs.activity.compose)
+    implementation(libs.profileinstaller)
 
     implementation(platform(libs.compose.bom))
     implementation(libs.bundles.compose)

@@ -1,0 +1,1204 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Goku 1",
+      "description": "Goku (benchmark fixture item 1).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 2,
+      "name": "Vegeta 2",
+      "description": "Vegeta (benchmark fixture item 2).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 3,
+      "name": "Piccolo 3",
+      "description": "Piccolo (benchmark fixture item 3).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 4,
+      "name": "Bulma 4",
+      "description": "Bulma (benchmark fixture item 4).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 5,
+      "name": "Freezer 5",
+      "description": "Freezer (benchmark fixture item 5).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 6,
+      "name": "Zarbon 6",
+      "description": "Zarbon (benchmark fixture item 6).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 7,
+      "name": "Dodoria 7",
+      "description": "Dodoria (benchmark fixture item 7).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 8,
+      "name": "Ginyu 8",
+      "description": "Ginyu (benchmark fixture item 8).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 9,
+      "name": "Celula 9",
+      "description": "Celula (benchmark fixture item 9).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 10,
+      "name": "Gohan 10",
+      "description": "Gohan (benchmark fixture item 10).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 11,
+      "name": "Goku 11",
+      "description": "Goku (benchmark fixture item 11).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 12,
+      "name": "Vegeta 12",
+      "description": "Vegeta (benchmark fixture item 12).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 13,
+      "name": "Piccolo 13",
+      "description": "Piccolo (benchmark fixture item 13).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 14,
+      "name": "Bulma 14",
+      "description": "Bulma (benchmark fixture item 14).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 15,
+      "name": "Freezer 15",
+      "description": "Freezer (benchmark fixture item 15).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 16,
+      "name": "Zarbon 16",
+      "description": "Zarbon (benchmark fixture item 16).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 17,
+      "name": "Dodoria 17",
+      "description": "Dodoria (benchmark fixture item 17).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 18,
+      "name": "Ginyu 18",
+      "description": "Ginyu (benchmark fixture item 18).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 19,
+      "name": "Celula 19",
+      "description": "Celula (benchmark fixture item 19).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 20,
+      "name": "Gohan 20",
+      "description": "Gohan (benchmark fixture item 20).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 21,
+      "name": "Goku 21",
+      "description": "Goku (benchmark fixture item 21).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 22,
+      "name": "Vegeta 22",
+      "description": "Vegeta (benchmark fixture item 22).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 23,
+      "name": "Piccolo 23",
+      "description": "Piccolo (benchmark fixture item 23).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 24,
+      "name": "Bulma 24",
+      "description": "Bulma (benchmark fixture item 24).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 25,
+      "name": "Freezer 25",
+      "description": "Freezer (benchmark fixture item 25).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 26,
+      "name": "Zarbon 26",
+      "description": "Zarbon (benchmark fixture item 26).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 27,
+      "name": "Dodoria 27",
+      "description": "Dodoria (benchmark fixture item 27).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 28,
+      "name": "Ginyu 28",
+      "description": "Ginyu (benchmark fixture item 28).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 29,
+      "name": "Celula 29",
+      "description": "Celula (benchmark fixture item 29).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 30,
+      "name": "Gohan 30",
+      "description": "Gohan (benchmark fixture item 30).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 31,
+      "name": "Goku 31",
+      "description": "Goku (benchmark fixture item 31).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 32,
+      "name": "Vegeta 32",
+      "description": "Vegeta (benchmark fixture item 32).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 33,
+      "name": "Piccolo 33",
+      "description": "Piccolo (benchmark fixture item 33).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 34,
+      "name": "Bulma 34",
+      "description": "Bulma (benchmark fixture item 34).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 35,
+      "name": "Freezer 35",
+      "description": "Freezer (benchmark fixture item 35).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 36,
+      "name": "Zarbon 36",
+      "description": "Zarbon (benchmark fixture item 36).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 37,
+      "name": "Dodoria 37",
+      "description": "Dodoria (benchmark fixture item 37).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 38,
+      "name": "Ginyu 38",
+      "description": "Ginyu (benchmark fixture item 38).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 39,
+      "name": "Celula 39",
+      "description": "Celula (benchmark fixture item 39).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 40,
+      "name": "Gohan 40",
+      "description": "Gohan (benchmark fixture item 40).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 41,
+      "name": "Goku 41",
+      "description": "Goku (benchmark fixture item 41).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 42,
+      "name": "Vegeta 42",
+      "description": "Vegeta (benchmark fixture item 42).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 43,
+      "name": "Piccolo 43",
+      "description": "Piccolo (benchmark fixture item 43).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 44,
+      "name": "Bulma 44",
+      "description": "Bulma (benchmark fixture item 44).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 45,
+      "name": "Freezer 45",
+      "description": "Freezer (benchmark fixture item 45).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 46,
+      "name": "Zarbon 46",
+      "description": "Zarbon (benchmark fixture item 46).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 47,
+      "name": "Dodoria 47",
+      "description": "Dodoria (benchmark fixture item 47).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 48,
+      "name": "Ginyu 48",
+      "description": "Ginyu (benchmark fixture item 48).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 49,
+      "name": "Celula 49",
+      "description": "Celula (benchmark fixture item 49).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 50,
+      "name": "Gohan 50",
+      "description": "Gohan (benchmark fixture item 50).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 51,
+      "name": "Goku 51",
+      "description": "Goku (benchmark fixture item 51).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 52,
+      "name": "Vegeta 52",
+      "description": "Vegeta (benchmark fixture item 52).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 53,
+      "name": "Piccolo 53",
+      "description": "Piccolo (benchmark fixture item 53).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 54,
+      "name": "Bulma 54",
+      "description": "Bulma (benchmark fixture item 54).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 55,
+      "name": "Freezer 55",
+      "description": "Freezer (benchmark fixture item 55).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 56,
+      "name": "Zarbon 56",
+      "description": "Zarbon (benchmark fixture item 56).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 57,
+      "name": "Dodoria 57",
+      "description": "Dodoria (benchmark fixture item 57).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 58,
+      "name": "Ginyu 58",
+      "description": "Ginyu (benchmark fixture item 58).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 59,
+      "name": "Celula 59",
+      "description": "Celula (benchmark fixture item 59).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 60,
+      "name": "Gohan 60",
+      "description": "Gohan (benchmark fixture item 60).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 61,
+      "name": "Goku 61",
+      "description": "Goku (benchmark fixture item 61).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 62,
+      "name": "Vegeta 62",
+      "description": "Vegeta (benchmark fixture item 62).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 63,
+      "name": "Piccolo 63",
+      "description": "Piccolo (benchmark fixture item 63).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 64,
+      "name": "Bulma 64",
+      "description": "Bulma (benchmark fixture item 64).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 65,
+      "name": "Freezer 65",
+      "description": "Freezer (benchmark fixture item 65).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 66,
+      "name": "Zarbon 66",
+      "description": "Zarbon (benchmark fixture item 66).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 67,
+      "name": "Dodoria 67",
+      "description": "Dodoria (benchmark fixture item 67).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 68,
+      "name": "Ginyu 68",
+      "description": "Ginyu (benchmark fixture item 68).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 69,
+      "name": "Celula 69",
+      "description": "Celula (benchmark fixture item 69).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 70,
+      "name": "Gohan 70",
+      "description": "Gohan (benchmark fixture item 70).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 71,
+      "name": "Goku 71",
+      "description": "Goku (benchmark fixture item 71).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 72,
+      "name": "Vegeta 72",
+      "description": "Vegeta (benchmark fixture item 72).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 73,
+      "name": "Piccolo 73",
+      "description": "Piccolo (benchmark fixture item 73).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 74,
+      "name": "Bulma 74",
+      "description": "Bulma (benchmark fixture item 74).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 75,
+      "name": "Freezer 75",
+      "description": "Freezer (benchmark fixture item 75).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 76,
+      "name": "Zarbon 76",
+      "description": "Zarbon (benchmark fixture item 76).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 77,
+      "name": "Dodoria 77",
+      "description": "Dodoria (benchmark fixture item 77).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 78,
+      "name": "Ginyu 78",
+      "description": "Ginyu (benchmark fixture item 78).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 79,
+      "name": "Celula 79",
+      "description": "Celula (benchmark fixture item 79).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 80,
+      "name": "Gohan 80",
+      "description": "Gohan (benchmark fixture item 80).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 81,
+      "name": "Goku 81",
+      "description": "Goku (benchmark fixture item 81).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 82,
+      "name": "Vegeta 82",
+      "description": "Vegeta (benchmark fixture item 82).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 83,
+      "name": "Piccolo 83",
+      "description": "Piccolo (benchmark fixture item 83).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 84,
+      "name": "Bulma 84",
+      "description": "Bulma (benchmark fixture item 84).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 85,
+      "name": "Freezer 85",
+      "description": "Freezer (benchmark fixture item 85).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 86,
+      "name": "Zarbon 86",
+      "description": "Zarbon (benchmark fixture item 86).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 87,
+      "name": "Dodoria 87",
+      "description": "Dodoria (benchmark fixture item 87).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 88,
+      "name": "Ginyu 88",
+      "description": "Ginyu (benchmark fixture item 88).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 89,
+      "name": "Celula 89",
+      "description": "Celula (benchmark fixture item 89).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 90,
+      "name": "Gohan 90",
+      "description": "Gohan (benchmark fixture item 90).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 91,
+      "name": "Goku 91",
+      "description": "Goku (benchmark fixture item 91).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 92,
+      "name": "Vegeta 92",
+      "description": "Vegeta (benchmark fixture item 92).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 93,
+      "name": "Piccolo 93",
+      "description": "Piccolo (benchmark fixture item 93).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 94,
+      "name": "Bulma 94",
+      "description": "Bulma (benchmark fixture item 94).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 95,
+      "name": "Freezer 95",
+      "description": "Freezer (benchmark fixture item 95).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 96,
+      "name": "Zarbon 96",
+      "description": "Zarbon (benchmark fixture item 96).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 97,
+      "name": "Dodoria 97",
+      "description": "Dodoria (benchmark fixture item 97).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 98,
+      "name": "Ginyu 98",
+      "description": "Ginyu (benchmark fixture item 98).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 99,
+      "name": "Celula 99",
+      "description": "Celula (benchmark fixture item 99).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 100,
+      "name": "Gohan 100",
+      "description": "Gohan (benchmark fixture item 100).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 101,
+      "name": "Goku 101",
+      "description": "Goku (benchmark fixture item 101).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 102,
+      "name": "Vegeta 102",
+      "description": "Vegeta (benchmark fixture item 102).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 103,
+      "name": "Piccolo 103",
+      "description": "Piccolo (benchmark fixture item 103).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 104,
+      "name": "Bulma 104",
+      "description": "Bulma (benchmark fixture item 104).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 105,
+      "name": "Freezer 105",
+      "description": "Freezer (benchmark fixture item 105).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 106,
+      "name": "Zarbon 106",
+      "description": "Zarbon (benchmark fixture item 106).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 107,
+      "name": "Dodoria 107",
+      "description": "Dodoria (benchmark fixture item 107).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 108,
+      "name": "Ginyu 108",
+      "description": "Ginyu (benchmark fixture item 108).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 109,
+      "name": "Celula 109",
+      "description": "Celula (benchmark fixture item 109).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 110,
+      "name": "Gohan 110",
+      "description": "Gohan (benchmark fixture item 110).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 111,
+      "name": "Goku 111",
+      "description": "Goku (benchmark fixture item 111).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 112,
+      "name": "Vegeta 112",
+      "description": "Vegeta (benchmark fixture item 112).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 113,
+      "name": "Piccolo 113",
+      "description": "Piccolo (benchmark fixture item 113).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 114,
+      "name": "Bulma 114",
+      "description": "Bulma (benchmark fixture item 114).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 115,
+      "name": "Freezer 115",
+      "description": "Freezer (benchmark fixture item 115).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 116,
+      "name": "Zarbon 116",
+      "description": "Zarbon (benchmark fixture item 116).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 117,
+      "name": "Dodoria 117",
+      "description": "Dodoria (benchmark fixture item 117).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 118,
+      "name": "Ginyu 118",
+      "description": "Ginyu (benchmark fixture item 118).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 119,
+      "name": "Celula 119",
+      "description": "Celula (benchmark fixture item 119).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 120,
+      "name": "Gohan 120",
+      "description": "Gohan (benchmark fixture item 120).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 121,
+      "name": "Goku 121",
+      "description": "Goku (benchmark fixture item 121).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 122,
+      "name": "Vegeta 122",
+      "description": "Vegeta (benchmark fixture item 122).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 123,
+      "name": "Piccolo 123",
+      "description": "Piccolo (benchmark fixture item 123).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 124,
+      "name": "Bulma 124",
+      "description": "Bulma (benchmark fixture item 124).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 125,
+      "name": "Freezer 125",
+      "description": "Freezer (benchmark fixture item 125).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 126,
+      "name": "Zarbon 126",
+      "description": "Zarbon (benchmark fixture item 126).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 127,
+      "name": "Dodoria 127",
+      "description": "Dodoria (benchmark fixture item 127).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 128,
+      "name": "Ginyu 128",
+      "description": "Ginyu (benchmark fixture item 128).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 129,
+      "name": "Celula 129",
+      "description": "Celula (benchmark fixture item 129).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 130,
+      "name": "Gohan 130",
+      "description": "Gohan (benchmark fixture item 130).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 131,
+      "name": "Goku 131",
+      "description": "Goku (benchmark fixture item 131).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 132,
+      "name": "Vegeta 132",
+      "description": "Vegeta (benchmark fixture item 132).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 133,
+      "name": "Piccolo 133",
+      "description": "Piccolo (benchmark fixture item 133).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 134,
+      "name": "Bulma 134",
+      "description": "Bulma (benchmark fixture item 134).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 135,
+      "name": "Freezer 135",
+      "description": "Freezer (benchmark fixture item 135).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 136,
+      "name": "Zarbon 136",
+      "description": "Zarbon (benchmark fixture item 136).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 137,
+      "name": "Dodoria 137",
+      "description": "Dodoria (benchmark fixture item 137).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 138,
+      "name": "Ginyu 138",
+      "description": "Ginyu (benchmark fixture item 138).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 139,
+      "name": "Celula 139",
+      "description": "Celula (benchmark fixture item 139).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 140,
+      "name": "Gohan 140",
+      "description": "Gohan (benchmark fixture item 140).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 141,
+      "name": "Goku 141",
+      "description": "Goku (benchmark fixture item 141).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 142,
+      "name": "Vegeta 142",
+      "description": "Vegeta (benchmark fixture item 142).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 143,
+      "name": "Piccolo 143",
+      "description": "Piccolo (benchmark fixture item 143).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 144,
+      "name": "Bulma 144",
+      "description": "Bulma (benchmark fixture item 144).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 145,
+      "name": "Freezer 145",
+      "description": "Freezer (benchmark fixture item 145).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 146,
+      "name": "Zarbon 146",
+      "description": "Zarbon (benchmark fixture item 146).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 147,
+      "name": "Dodoria 147",
+      "description": "Dodoria (benchmark fixture item 147).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 148,
+      "name": "Ginyu 148",
+      "description": "Ginyu (benchmark fixture item 148).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 149,
+      "name": "Celula 149",
+      "description": "Celula (benchmark fixture item 149).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 150,
+      "name": "Gohan 150",
+      "description": "Gohan (benchmark fixture item 150).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 151,
+      "name": "Goku 151",
+      "description": "Goku (benchmark fixture item 151).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 152,
+      "name": "Vegeta 152",
+      "description": "Vegeta (benchmark fixture item 152).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 153,
+      "name": "Piccolo 153",
+      "description": "Piccolo (benchmark fixture item 153).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 154,
+      "name": "Bulma 154",
+      "description": "Bulma (benchmark fixture item 154).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 155,
+      "name": "Freezer 155",
+      "description": "Freezer (benchmark fixture item 155).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 156,
+      "name": "Zarbon 156",
+      "description": "Zarbon (benchmark fixture item 156).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 157,
+      "name": "Dodoria 157",
+      "description": "Dodoria (benchmark fixture item 157).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 158,
+      "name": "Ginyu 158",
+      "description": "Ginyu (benchmark fixture item 158).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 159,
+      "name": "Celula 159",
+      "description": "Celula (benchmark fixture item 159).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 160,
+      "name": "Gohan 160",
+      "description": "Gohan (benchmark fixture item 160).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 161,
+      "name": "Goku 161",
+      "description": "Goku (benchmark fixture item 161).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 162,
+      "name": "Vegeta 162",
+      "description": "Vegeta (benchmark fixture item 162).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 163,
+      "name": "Piccolo 163",
+      "description": "Piccolo (benchmark fixture item 163).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 164,
+      "name": "Bulma 164",
+      "description": "Bulma (benchmark fixture item 164).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 165,
+      "name": "Freezer 165",
+      "description": "Freezer (benchmark fixture item 165).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 166,
+      "name": "Zarbon 166",
+      "description": "Zarbon (benchmark fixture item 166).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 167,
+      "name": "Dodoria 167",
+      "description": "Dodoria (benchmark fixture item 167).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 168,
+      "name": "Ginyu 168",
+      "description": "Ginyu (benchmark fixture item 168).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 169,
+      "name": "Celula 169",
+      "description": "Celula (benchmark fixture item 169).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 170,
+      "name": "Gohan 170",
+      "description": "Gohan (benchmark fixture item 170).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 171,
+      "name": "Goku 171",
+      "description": "Goku (benchmark fixture item 171).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 172,
+      "name": "Vegeta 172",
+      "description": "Vegeta (benchmark fixture item 172).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 173,
+      "name": "Piccolo 173",
+      "description": "Piccolo (benchmark fixture item 173).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 174,
+      "name": "Bulma 174",
+      "description": "Bulma (benchmark fixture item 174).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 175,
+      "name": "Freezer 175",
+      "description": "Freezer (benchmark fixture item 175).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 176,
+      "name": "Zarbon 176",
+      "description": "Zarbon (benchmark fixture item 176).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 177,
+      "name": "Dodoria 177",
+      "description": "Dodoria (benchmark fixture item 177).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 178,
+      "name": "Ginyu 178",
+      "description": "Ginyu (benchmark fixture item 178).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 179,
+      "name": "Celula 179",
+      "description": "Celula (benchmark fixture item 179).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 180,
+      "name": "Gohan 180",
+      "description": "Gohan (benchmark fixture item 180).",
+      "image": "file:///android_asset/characters/19.webp"
+    },
+    {
+      "id": 181,
+      "name": "Goku 181",
+      "description": "Goku (benchmark fixture item 181).",
+      "image": "file:///android_asset/characters/0.webp"
+    },
+    {
+      "id": 182,
+      "name": "Vegeta 182",
+      "description": "Vegeta (benchmark fixture item 182).",
+      "image": "file:///android_asset/characters/1.webp"
+    },
+    {
+      "id": 183,
+      "name": "Piccolo 183",
+      "description": "Piccolo (benchmark fixture item 183).",
+      "image": "file:///android_asset/characters/2.webp"
+    },
+    {
+      "id": 184,
+      "name": "Bulma 184",
+      "description": "Bulma (benchmark fixture item 184).",
+      "image": "file:///android_asset/characters/3.webp"
+    },
+    {
+      "id": 185,
+      "name": "Freezer 185",
+      "description": "Freezer (benchmark fixture item 185).",
+      "image": "file:///android_asset/characters/4.webp"
+    },
+    {
+      "id": 186,
+      "name": "Zarbon 186",
+      "description": "Zarbon (benchmark fixture item 186).",
+      "image": "file:///android_asset/characters/5.webp"
+    },
+    {
+      "id": 187,
+      "name": "Dodoria 187",
+      "description": "Dodoria (benchmark fixture item 187).",
+      "image": "file:///android_asset/characters/6.webp"
+    },
+    {
+      "id": 188,
+      "name": "Ginyu 188",
+      "description": "Ginyu (benchmark fixture item 188).",
+      "image": "file:///android_asset/characters/7.webp"
+    },
+    {
+      "id": 189,
+      "name": "Celula 189",
+      "description": "Celula (benchmark fixture item 189).",
+      "image": "file:///android_asset/characters/8.webp"
+    },
+    {
+      "id": 190,
+      "name": "Gohan 190",
+      "description": "Gohan (benchmark fixture item 190).",
+      "image": "file:///android_asset/characters/9.webp"
+    },
+    {
+      "id": 191,
+      "name": "Goku 191",
+      "description": "Goku (benchmark fixture item 191).",
+      "image": "file:///android_asset/characters/10.webp"
+    },
+    {
+      "id": 192,
+      "name": "Vegeta 192",
+      "description": "Vegeta (benchmark fixture item 192).",
+      "image": "file:///android_asset/characters/11.webp"
+    },
+    {
+      "id": 193,
+      "name": "Piccolo 193",
+      "description": "Piccolo (benchmark fixture item 193).",
+      "image": "file:///android_asset/characters/12.webp"
+    },
+    {
+      "id": 194,
+      "name": "Bulma 194",
+      "description": "Bulma (benchmark fixture item 194).",
+      "image": "file:///android_asset/characters/13.webp"
+    },
+    {
+      "id": 195,
+      "name": "Freezer 195",
+      "description": "Freezer (benchmark fixture item 195).",
+      "image": "file:///android_asset/characters/14.webp"
+    },
+    {
+      "id": 196,
+      "name": "Zarbon 196",
+      "description": "Zarbon (benchmark fixture item 196).",
+      "image": "file:///android_asset/characters/15.webp"
+    },
+    {
+      "id": 197,
+      "name": "Dodoria 197",
+      "description": "Dodoria (benchmark fixture item 197).",
+      "image": "file:///android_asset/characters/16.webp"
+    },
+    {
+      "id": 198,
+      "name": "Ginyu 198",
+      "description": "Ginyu (benchmark fixture item 198).",
+      "image": "file:///android_asset/characters/17.webp"
+    },
+    {
+      "id": 199,
+      "name": "Celula 199",
+      "description": "Celula (benchmark fixture item 199).",
+      "image": "file:///android_asset/characters/18.webp"
+    },
+    {
+      "id": 200,
+      "name": "Gohan 200",
+      "description": "Gohan (benchmark fixture item 200).",
+      "image": "file:///android_asset/characters/19.webp"
+    }
+  ]
+}
