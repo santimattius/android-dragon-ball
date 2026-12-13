@@ -10,12 +10,16 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Code
+import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Scaffold
@@ -23,10 +27,18 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTagsAsResourceId
+import androidx.compose.ui.util.lerp
+import kotlinx.coroutines.launch
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -60,15 +72,46 @@ fun HomeScreenRoute(
     )
 }
 
+internal const val CHARACTER_GRID_TAG = "character_grid"
+internal const val SCROLL_TO_TOP_TAG = "scroll_to_top"
+internal const val MIN_TOP_BAR_ALPHA = 0.6f
+internal const val TOP_BAR_FULL_ALPHA_OFFSET_PX = 300
+
+internal fun topBarAlpha(firstVisibleItemScrollOffset: Int): Float {
+    val fraction = (firstVisibleItemScrollOffset.toFloat() / TOP_BAR_FULL_ALPHA_OFFSET_PX)
+        .coerceIn(0f, 1f)
+    return lerp(MIN_TOP_BAR_ALPHA, 1f, fraction)
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
 @Composable
 fun HomeScreen(
     state: HomeUiState,
     onClick: (Character) -> Unit = {},
     onOpenRepository: () -> Unit = {},
 ) {
+    val gridState = rememberLazyGridState()
+    val scope = rememberCoroutineScope()
+    val alpha = topBarAlpha(gridState.firstVisibleItemScrollOffset)
+    val showScrollToTop = gridState.firstVisibleItemIndex > 0
     Scaffold(
+        modifier = Modifier.semantics { testTagsAsResourceId = true },
+        floatingActionButton = {
+            if (showScrollToTop) {
+                FloatingActionButton(
+                    onClick = { scope.launch { gridState.animateScrollToItem(0) } },
+                    modifier = Modifier.testTag(SCROLL_TO_TOP_TAG),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.KeyboardArrowUp,
+                        contentDescription = stringResource(R.string.scroll_to_top),
+                    )
+                }
+            }
+        },
         topBar = {
             AppBar(
+                modifier = Modifier.alpha(alpha),
                 title = stringResource(id = R.string.app_name),
                 actions = {
                     IconButton(onClick = onOpenRepository) {
@@ -103,6 +146,7 @@ fun HomeScreen(
                 else -> {
                     GridOfCharacters(
                         characters = state.characters,
+                        gridState = gridState,
                         onClick = onClick
                     )
                 }
@@ -115,13 +159,15 @@ fun HomeScreen(
 private fun GridOfCharacters(
     modifier: Modifier = Modifier,
     characters: List<Character>,
+    gridState: LazyGridState,
     onClick: (Character) -> Unit = {},
 ) {
 
     LazyVerticalGrid(
         columns = GridCells.Adaptive(minSize = 160.dp),
         contentPadding = PaddingValues(4.dp),
-        modifier = modifier
+        state = gridState,
+        modifier = modifier.testTag(CHARACTER_GRID_TAG)
     ) {
 
         items(characters, key = { it.id }) { character ->
