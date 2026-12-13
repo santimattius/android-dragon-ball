@@ -107,6 +107,16 @@ Outputs (JSON results and traces) land in `macrobenchmark/build/outputs/connecte
 
 Run-to-run spread at P99 `frameDurationCpuMs` is about 1.2 ms; treat smaller differences as inconclusive. These numbers describe this device and these conditions only.
 
+Same code and protocol on a **Pixel 6a** (Android 16 / API 36, display fixed at 60 Hz, portrait, ~78 frames per iteration vs ~133 on the moto g05):
+
+| Run | frameDurationCpuMs P50 / P90 / P95 / P99 | frameOverrunMs P50 / P90 / P95 / P99 | Frames with overrun > 0 |
+|-----|------------------------------------------|--------------------------------------|-------------------------|
+| 1 | 5.6 / 8.4 / 9.7 / 12.7 | -9.1 / -5.2 / -4.1 / -2.6 | 5 / 777 |
+| 2 | 5.3 / 7.9 / 8.9 / 12.9 | -9.4 / -6.4 / -4.6 / -2.4 | 4 / 794 |
+| 3 | 5.3 / 8.1 / 8.8 / 14.0 | -9.5 / -5.7 / -4.1 / -1.5 | 6 / 799 |
+
+The two devices are not directly comparable: resolution (1080×2400 vs 720×1604), effective refresh rate (the moto's frame count suggests it scrolled at 90 Hz), Android version and CPU clock state (`cpuLocked` true on the moto, false on the 6a) all differ.
+
 ## 🔗 Deep Links
 
 Character details can be opened with either supported URI:
