@@ -78,6 +78,27 @@ Generate coverage reports for your builds:
 - **Debug**: `./gradlew :app:testDebugUnitTestCoverage`
 - **Release**: `./gradlew :app:testReleaseUnitTestCoverage`
 
+## 📈 Compose performance series — Part 1: measuring scroll
+
+Companion code for measuring scroll performance of the Home character grid with Macrobenchmark.
+
+- **`benchmark` build type** (`:app`): release-like (minified, non-debuggable, `<profileable>`), signed with the debug key, and ProfileInstaller (>= 1.3) included.
+- **Local fixture**: the `benchmark` variant reads 200 characters from `app/src/benchmark/assets/characters.json` and loads locally generated WebP images from `file:///android_asset/characters/`, so no network is involved. Regenerate both deterministically with `python3 scripts/generate_benchmark_fixture.py` (requires Pillow). The list is long enough that three scroll gestures never reach the end.
+- **Test tags**: the Home `Scaffold` exposes `testTagsAsResourceId`, and the `LazyVerticalGrid` is tagged `character_grid`, which the benchmark uses to find the grid.
+- **Benchmark**: `:macrobenchmark` → `CharacterGridScrollBenchmark.scrollCharacterGrid` (`FrameTimingMetric`, `CompilationMode.Full()`, 10 iterations).
+
+Run it on a **physical device** (emulators give unreliable frame timings; API 31+ is needed for `frameOverrunMs`, API 34+ recommended):
+```shell
+./gradlew :macrobenchmark:connectedBenchmarkAndroidTest \
+  -P android.testInstrumentationRunnerArguments.class=com.santimattius.macrobenchmark.CharacterGridScrollBenchmark
+# or, equivalently for the only enabled variant:
+./gradlew :macrobenchmark:connectedCheck \
+  -P android.testInstrumentationRunnerArguments.class=com.santimattius.macrobenchmark.CharacterGridScrollBenchmark
+```
+Outputs (JSON results and traces) land in `macrobenchmark/build/outputs/connected_android_test_additional_output/`.
+
+**Results:** pending measurement on a physical device.
+
 ## 🔗 Deep Links
 
 Character details can be opened with either supported URI:
