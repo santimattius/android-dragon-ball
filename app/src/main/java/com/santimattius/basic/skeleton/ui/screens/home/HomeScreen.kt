@@ -93,11 +93,11 @@ fun HomeScreen(
                 }
 
                 state.hasError -> {
-                    Text(text = "Error")
+                    Text(text = stringResource(R.string.error))
                 }
 
                 state.characters.isEmpty() -> {
-                    Text(text = "Empty")
+                    Text(text = stringResource(R.string.empty))
                 }
 
                 else -> {
