@@ -77,6 +77,13 @@ internal const val SCROLL_TO_TOP_TAG = "scroll_to_top"
 internal const val MIN_TOP_BAR_ALPHA = 0.6f
 internal const val TOP_BAR_FULL_ALPHA_OFFSET_PX = 300
 
+/**
+ * Maps the offset *within the first visible item* to the top bar alpha.
+ *
+ * `firstVisibleItemScrollOffset` resets to 0 whenever a new row becomes the first visible
+ * item, so the alpha intentionally restarts at [MIN_TOP_BAR_ALPHA] on every row boundary.
+ * This is the experiment's chosen semantics, not a collapsing-toolbar pattern.
+ */
 internal fun topBarAlpha(firstVisibleItemScrollOffset: Int): Float {
     val fraction = (firstVisibleItemScrollOffset.toFloat() / TOP_BAR_FULL_ALPHA_OFFSET_PX)
         .coerceIn(0f, 1f)
@@ -92,6 +99,9 @@ fun HomeScreen(
 ) {
     val gridState = rememberLazyGridState()
     val scope = rememberCoroutineScope()
+    // Intentional performance baseline (Compose performance series, part 1): scroll state is
+    // read directly in composition, so HomeScreen recomposes on every scroll frame. Do not
+    // "fix" this here; the series measures it first and optimizes it in a later part.
     val alpha = topBarAlpha(gridState.firstVisibleItemScrollOffset)
     val showScrollToTop = gridState.firstVisibleItemIndex > 0
     Scaffold(

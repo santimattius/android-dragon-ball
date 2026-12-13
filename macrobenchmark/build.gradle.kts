@@ -18,7 +18,8 @@ android {
     }
 
     buildTypes {
-        // Matches the :app `benchmark` build type.
+        // Same name as the :app `benchmark` build type so Gradle pairs them. Only this test
+        // APK is debuggable; the app under test stays release-derived and non-debuggable.
         create("benchmark") {
             isDebuggable = true
             signingConfig = signingConfigs.getByName("debug")
