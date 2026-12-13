@@ -67,7 +67,7 @@ fun DetailScreen(
                 navIcon = if (showBackButton) {
                     AppBarIconModel(
                         icon = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = "Back",
+                        contentDescription = stringResource(R.string.back),
                         action = onBack
                     )
                 } else null
@@ -88,7 +88,7 @@ fun DetailScreen(
                 }
 
                 state.hasError -> {
-                    Text("Error while loading")
+                    Text(stringResource(R.string.error_loading))
                 }
 
                 state.character != null -> {
