@@ -97,7 +97,15 @@ Run it on a **physical device** (emulators give unreliable frame timings; API 31
 ```
 Outputs (JSON results and traces) land in `macrobenchmark/build/outputs/connected_android_test_additional_output/`.
 
-**Results:** pending measurement on a physical device.
+**Baseline results** (commit `891dfcf`, moto g05, Android 15 / API 35, adaptive 60/90 Hz display, `benchmark` variant, `CompilationMode.Full()`, 3 independent runs × 10 iterations, ~1,330 frames per run):
+
+| Run | frameDurationCpuMs P50 / P90 / P95 / P99 | frameOverrunMs P50 / P90 / P95 / P99 | Frames with overrun > 0 |
+|-----|------------------------------------------|--------------------------------------|-------------------------|
+| 1 | 4.5 / 6.2 / 7.6 / 10.3 | -9.9 / -8.2 / -7.1 / -4.2 | 0 / 1330 |
+| 2 | 4.5 / 6.5 / 7.7 / 9.9 | -9.9 / -8.2 / -6.9 / -4.8 | 1 / 1332 |
+| 3 | 4.5 / 6.3 / 7.9 / 11.1 | -9.9 / -8.1 / -6.7 / -4.0 | 3 / 1337 |
+
+Run-to-run spread at P99 `frameDurationCpuMs` is about 1.2 ms; treat smaller differences as inconclusive. These numbers describe this device and these conditions only.
 
 ## 🔗 Deep Links
 
