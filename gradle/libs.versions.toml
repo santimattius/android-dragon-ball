@@ -6,7 +6,7 @@ detektGradlePlugin = "1.23.8"
 googleSecretsPlugin = "2.0.1"
 automatticMeasureBuilds = "3.2.3"
 # Core
-androidxComposeBom = "2026.09.00"
+androidxComposeBom = "2026.11.01"
 activityCompose = "1.13.0"
 profileinstaller = "1.4.1"
 

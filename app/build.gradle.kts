@@ -19,7 +19,10 @@ kotlin {
 
 android {
     namespace = "com.santimattius.basic.skeleton"
-    compileSdk = 37
+    // Compose BOM 2026.11.01 (UI 1.13) requires compileSdk 37.1 or later.
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "com.santimattius.koin.skeleton"
