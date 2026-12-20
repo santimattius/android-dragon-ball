@@ -53,6 +53,7 @@ compose_ui_test_manifest = { group = "androidx.compose.ui", name = "ui-test-mani
 compose_material3 = { group = "androidx.compose.material3", name = "material3" }
 compose_icons = { group = "androidx.compose.material", name = "material-icons-extended" }
 compose_ui_test_junit = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+compose_runtime_tracing = { group = "androidx.compose.runtime", name = "runtime-tracing" }
 
 # Profile installer (required by Macrobenchmark, >= 1.3)
 profileinstaller = { module = "androidx.profileinstaller:profileinstaller", version.ref = "profileinstaller" }

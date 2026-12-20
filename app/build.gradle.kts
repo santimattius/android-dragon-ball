@@ -56,6 +56,19 @@ android {
             signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += listOf("release")
         }
+        // Diagnostic twin of `benchmark` for recomposition tracing (article part 2):
+        // same release-like build and local data set, plus `runtime-tracing`.
+        // Never measure with it: tracing overhead distorts frame timings.
+        create("diagnostic") {
+            initWith(getByName("benchmark"))
+            matchingFallbacks += listOf("benchmark", "release")
+        }
+    }
+    sourceSets {
+        getByName("diagnostic") {
+            kotlin.directories.add("src/benchmark/java")
+            assets.directories.add("src/benchmark/assets")
+        }
     }
     testOptions {
         unitTests {
@@ -109,6 +122,8 @@ dependencies {
     testImplementation(libs.lifecycle.viewmodel.testing)
     implementation(libs.activity.compose)
     implementation(libs.profileinstaller)
+    // Recomposition tracing (state reads/writes) for the diagnostic build type only.
+    "diagnosticImplementation"(libs.compose.runtime.tracing)
 
     implementation(platform(libs.compose.bom))
     implementation(libs.bundles.compose)

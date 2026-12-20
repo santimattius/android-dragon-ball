@@ -117,6 +117,25 @@ Same code and protocol on a **Pixel 6a** (Android 16 / API 36, display fixed at 
 
 The two devices are not directly comparable: resolution (1080×2400 vs 720×1604), effective refresh rate (the moto's frame count suggests it scrolled at 90 Hz), Android version and CPU clock state (`cpuLocked` true on the moto, false on the 6a) all differ.
 
+## 🔎 Compose performance series — Part 2: recomposition tracing
+
+Diagnose *why* the Home grid recomposes while scrolling, without touching the measured variant.
+
+- **`diagnostic` build type** (`:app`): a twin of `benchmark` (release-like, minified, non-debuggable, `<profileable>`, same local fixture) that adds `androidx.compose.runtime:runtime-tracing` (from Compose BOM `2026.11.01`, runtime-tracing `1.13.0`). The `benchmark` variant does **not** include it.
+- **Never measure with it**: recomposition tracing records state reads and writes and has a higher overhead than system tracing. Use it to explain recompositions, then measure again with the `benchmark` variant.
+- Both variants share the application id `com.santimattius.koin.skeleton`, so installing one replaces the other.
+
+Capture a trace on a device running API 29 or newer, with Python 3.10+ and `adb` on your `PATH`, using the official [`record_recomposition_trace.py`](https://github.com/android/performance-samples/tree/main/RecompositionTracing) script:
+
+```shell
+./gradlew :app:installDiagnostic
+adb shell am start -n com.santimattius.koin.skeleton/com.santimattius.basic.skeleton.MainActivity
+# scroll the grid while the script records for 10 seconds
+./record_recomposition_trace.py -p com.santimattius.koin.skeleton -t 10
+```
+
+The script writes `com.santimattius.koin.skeleton-recompose-<timestamp>.zip`; open it in [ui.perfetto.dev](https://ui.perfetto.dev). Selecting a state write shows the call stack that changed the state and a flow arrow to the recomposition it caused. If the trace has no Compose events, check that animations are enabled on the device.
+
 ## 🔗 Deep Links
 
 Character details can be opened with either supported URI:
