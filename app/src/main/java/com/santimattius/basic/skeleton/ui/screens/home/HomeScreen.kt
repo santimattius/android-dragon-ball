@@ -31,8 +31,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.semantics
@@ -99,10 +99,6 @@ fun HomeScreen(
 ) {
     val gridState = rememberLazyGridState()
     val scope = rememberCoroutineScope()
-    // Intentional performance baseline (Compose performance series, part 1): scroll state is
-    // read directly in composition, so HomeScreen recomposes on every scroll frame. Do not
-    // "fix" this here; the series measures it first and optimizes it in a later part.
-    val alpha = topBarAlpha(gridState.firstVisibleItemScrollOffset)
     val showScrollToTop = gridState.firstVisibleItemIndex > 0
     Scaffold(
         modifier = Modifier.semantics { testTagsAsResourceId = true },
@@ -121,7 +117,11 @@ fun HomeScreen(
         },
         topBar = {
             AppBar(
-                modifier = Modifier.alpha(alpha),
+                modifier = Modifier.graphicsLayer {
+                    alpha = topBarAlpha(gridState.firstVisibleItemScrollOffset)
+                    // Match Modifier.alpha: clip only when the bar is translucent.
+                    clip = alpha != 1f
+                },
                 title = stringResource(id = R.string.app_name),
                 actions = {
                     IconButton(onClick = onOpenRepository) {
