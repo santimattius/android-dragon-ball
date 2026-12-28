@@ -9,11 +9,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
-import coil3.ImageLoader
+import coil3.imageLoader
 import coil3.compose.LocalPlatformContext
 import coil3.compose.SubcomposeAsyncImage
-import coil3.network.okhttp.OkHttpNetworkFetcherFactory
-import okhttp3.OkHttpClient
 
 @Composable
 internal fun NetworkImage(
@@ -24,17 +22,7 @@ internal fun NetworkImage(
 ) {
     SubcomposeAsyncImage(
         model = imageUrl,
-        imageLoader = ImageLoader.Builder(LocalPlatformContext.current)
-            .components {
-                add(
-                    OkHttpNetworkFetcherFactory(
-                        callFactory = {
-                            OkHttpClient()
-                        }
-                    )
-                )
-            }
-            .build(),
+        imageLoader = LocalPlatformContext.current.imageLoader,
         contentDescription = contentDescription,
         contentScale = contentScale,
         modifier = modifier,
